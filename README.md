@@ -1,4 +1,4 @@
-# 🤖 mini-projet-llm-ollama
+﻿# 🤖 mini-projet-llm-ollama
 
 Assistant conversationnel intelligent basé sur un **LLM local** exécuté avec **Ollama**, avec une interface **Streamlit**.
 
@@ -53,9 +53,9 @@ Le serveur Ollama doit tourner (`ollama serve`, lancé automatiquement par l'app
 | Caractéristique | Valeur |
 |---|---|
 | Éditeur | Meta |
-| Paramètres | ~3 milliards |
-| Taille (quantifié Q4) | ~2 Go |
-| Contexte | 128 000 tokens |
+| Paramètres | 3,2 milliards |
+| Taille (quantification Q4_K_M) | 2,0 Go |
+| Contexte | 131 072 tokens |
 | Langues | Multilingue (dont le français) |
 | Usage | Dialogue, résumé, questions-réponses |
 
@@ -69,3 +69,4 @@ Les caractéristiques exactes d'un modèle installé s'obtiennent avec `ollama s
 ## Configuration
 
 Dans [config.py](config.py) : URL d'Ollama, modèle par défaut, prompt système, température.
+
