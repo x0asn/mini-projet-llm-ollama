@@ -64,9 +64,22 @@ Les caractéristiques exactes d'un modèle installé s'obtiennent avec `ollama s
 
 ## Captures d'écran
 
+**Interface Streamlit**
+
 ![Interface](screenshots/interface.png)
+
+![Interface - conversation](screenshots/interface2.png)
+
+**Test du modèle dans le terminal** (`ollama run llama3.2`)
+
+![Terminal](screenshots/terminal.png)
+
+**Caractéristiques du modèle** (`ollama show llama3.2`)
+
+![Modèle](screenshots/modele.png)
 
 ## Configuration
 
 Dans [config.py](config.py) : URL d'Ollama, modèle par défaut, prompt système, température.
+
 
